@@ -1,0 +1,8 @@
+{
+  "name": "SmartPath AI: Traffic Optimization System",
+  "description": "A comprehensive smart city traffic management dashboard using Gemini AI for predictive analytics, reinforcement learning simulation for signal optimization, and real-time computer vision data visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
